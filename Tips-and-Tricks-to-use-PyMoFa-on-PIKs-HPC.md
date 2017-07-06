@@ -1,7 +1,7 @@
 to submit an experiment using pymofa to the slurm batch system, use
 
 ```
-srun --mpi=pmi2
+srun --mpi=pmi2 <...>
 ```
 
 to ensure proper distribution of tasks between nodes.
